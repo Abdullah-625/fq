@@ -22,13 +22,13 @@ const SITE_DATA = {
     },
     {
       name: "Mosabbir",
-      role: "2305084 / Nickname • Role",
+      role: "2305084 / Mojammel • Luccha",
       bio: "Never misses a group photo or a good joke.",
       photo: "images/friends/mosabbir.jpg"
     },
     {
       name: "Rubaiyet",
-      role: "2305007 / Nickname • Role",
+      role: "2305007 / Rubs • Masterbator",
       bio: "Brings the playlist and the best stories.",
       photo: "images/friends/rubaiyet.jpg"
     },
