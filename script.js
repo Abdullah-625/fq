@@ -10,61 +10,61 @@ const SITE_DATA = {
   friends: [
     {
       name: "Fardin",
-      role: "ID / Nickname • Role",
+      role: "2305009 / Nortoki • Leader",
       bio: "Always down for a spontaneous midnight tea run.",
       photo: "images/friends/fardin.jpg"
     },
     {
       name: "Riyad",
-      role: "ID / Nickname • Role",
+      role: "2305022 / BP • Founder",
       bio: "The unofficial trip planner and spreadsheet keeper.",
       photo: "images/friends/riyad.jpg"
     },
     {
       name: "Mosabbir",
-      role: "ID / Nickname • Role",
+      role: "2305084 / Nickname • Role",
       bio: "Never misses a group photo or a good joke.",
       photo: "images/friends/mosabbir.jpg"
     },
     {
       name: "Rubaiyet",
-      role: "ID / Nickname • Role",
+      role: "2305007 / Nickname • Role",
       bio: "Brings the playlist and the best stories.",
       photo: "images/friends/rubaiyet.jpg"
     },
     {
       name: "Abdullah",
-      role: "ID / Nickname • Role",
+      role: "2305043 / Choto • Hacker",
       bio: "Always 10 minutes late, always worth the wait.",
       photo: "images/friends/abdullah.jpg"
     },
     {
       name: "Tofayel",
-      role: "ID / Nickname • Role",
+      role: "2305017 / Topper • Generel",
       bio: "The calm voice of reason in every chaotic plan.",
       photo: "images/friends/tofayel.jpg"
     },
     {
       name: "Shovon",
-      role: "ID / Nickname • Role",
+      role: "2305059 / Bhaiya • BBC",
       bio: "Master of last-minute exam prep and snacks.",
       photo: "images/friends/shovon.jpg"
     },
     {
       name: "Tasnim",
-      role: "ID / Nickname • Role",
+      role: "2305051 / Ripa Bhabi • Gay",
       bio: "First to suggest a tour, last to pack.",
       photo: "images/friends/tasnim.jpg"
     },
     {
       name: "Shawon",
-      role: "ID / Nickname • Role",
+      role: "2305027 / Class 4 • General",
       bio: "Keeps the group chat alive at 2 AM.",
       photo: "images/friends/shawon.webp"
     },
     {
       name: "Tamzid",
-      role: "ID / Nickname • Role",
+      role: "2305046 / Nerd • General",
       bio: "Photographer behind half of these memories.",
       photo: "images/friends/tamzid.jpg"
     }
