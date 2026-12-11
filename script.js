@@ -85,52 +85,52 @@ const SITE_DATA = {
       photo: "images/memories/Dhonsiri.jpg"
     },
     {
-      title: "Rainy Afternoon Walk",
-      place: "Riverside Promenade",
-      time: "July 08, 2024 • 5:10 PM",
+      title: "Shovon's Birthday",
+      place: "Fossil er Mor",
+      time: "November 12, 2026 • 11:30 PM",
       photo: "images/memories/shovonbd.jpg"
     },
     {
-      title: "Post-Exam Celebration",
-      place: "Downtown Rooftop Cafe",
+      title: "Viral Beriyani",
+      place: "Chorkhoi",
       time: "September 19, 2024 • 8:00 PM",
       photo: "images/memories/viralbiri.jpg"
     },
     {
-      title: "Early Morning Road Trip",
-      place: "Highway Viewpoint",
+      title: "Ratargul Trip",
+      place: "Sylhet",
       time: "November 03, 2024 • 6:20 AM",
       photo: "images/memories/ratargul.JPG"
     },
     {
-      title: "Winter Bonfire Night",
-      place: "Hall Courtyard",
+      title: "Sadapathor Trip",
+      place: "Sylhet",
       time: "December 27, 2024 • 10:45 PM",
       photo: "images/memories/sadapator.JPG"
     },
     {
-      title: "Annual Group Tour",
-      place: "Hilltop Resort",
+      title: "Tamzid's Birthday",
+      place: "Fazlul Haque Hall",
       time: "February 14, 2025 • 3:40 PM",
       photo: "images/memories/tamzidbd.jpg"
     },
     {
-      title: "Sunset by the Water",
-      place: "Brahmaputra Riverbank",
+      title: "Mosabbir's Birthday",
+      place: "Awal Cha",
       time: "May 11, 2025 • 6:05 PM",
       photo: "images/memories/mujabd.jpg"
     },
     {
-      title: "Birthday Surprise",
-      place: "Room 304",
+      title: "Electrification tour",
+      place: "Muktagacha",
       time: "August 29, 2025 • 12:01 AM",
       photo: "images/memories/elec.jpg"
     },
     {
-      title: "Full Squad Reunion",
-      place: "Main Gate Plaza",
+      title: "Lalbag Fort",
+      place: "Dhaka",
       time: "November 18, 2026 • 5:00 PM",
-      photo: "images/memories/memory10.jpg"
+      photo: "images/memories/dhaka.jpg"
     }
   ]
 };
