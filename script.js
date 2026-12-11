@@ -73,16 +73,16 @@ const SITE_DATA = {
   // 10 Group Memory Photos with Place & Time
   memories: [
     {
-      title: "First Day Together",
-      place: "Campus Central Field",
-      time: "January 15, 2024 • 4:30 PM",
-      photo: "images/memories/memory1.jpg"
+      title: "Condom Distrubution",
+      place: "Fossil er Mor",
+      time: "December 10, 2026 • 11:30 PM",
+      photo: "images/memories/condom.jpg"
     },
     {
-      title: "Late Night Adda",
-      place: "TSC Tea Stall",
-      time: "March 22, 2024 • 11:15 PM",
-      photo: "images/memories/memory2.jpg"
+      title: "Dhon Shilri Resturent",
+      place: "Abidin Park",
+      time: "December 4, 2026 • 10:19 AM",
+      photo: "images/memories/Dhonsiri.jpg"
     },
     {
       title: "Rainy Afternoon Walk",
