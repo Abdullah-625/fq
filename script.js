@@ -1,0 +1,212 @@
+// =========================================================
+// EDITABLE CONFIGURATION — Update names, photos, places & dates here
+// =========================================================
+const SITE_DATA = {
+  title: "The 10 Originals",
+  subtitle: "Ten friends, countless late nights, and the places we left our mark.",
+  footer: "The Squad Archive • Built & Hosted on GitHub",
+
+  // 10 Friends Identity List
+  friends: [
+    {
+      name: "Fardin",
+      role: "ID / Nickname • Role",
+      bio: "Always down for a spontaneous midnight tea run.",
+      photo: "images/friends/fardin.jpg"
+    },
+    {
+      name: "Riyad",
+      role: "ID / Nickname • Role",
+      bio: "The unofficial trip planner and spreadsheet keeper.",
+      photo: "images/friends/riyad.jpg"
+    },
+    {
+      name: "Mosabbir",
+      role: "ID / Nickname • Role",
+      bio: "Never misses a group photo or a good joke.",
+      photo: "images/friends/mosabbir.jpg"
+    },
+    {
+      name: "Rubaiyet",
+      role: "ID / Nickname • Role",
+      bio: "Brings the playlist and the best stories.",
+      photo: "images/friends/rubaiyet.jpg"
+    },
+    {
+      name: "Abdullah",
+      role: "ID / Nickname • Role",
+      bio: "Always 10 minutes late, always worth the wait.",
+      photo: "images/friends/abdullah.jpg"
+    },
+    {
+      name: "Tofayel",
+      role: "ID / Nickname • Role",
+      bio: "The calm voice of reason in every chaotic plan.",
+      photo: "images/friends/tofayel.jpg"
+    },
+    {
+      name: "Shovon",
+      role: "ID / Nickname • Role",
+      bio: "Master of last-minute exam prep and snacks.",
+      photo: "images/friends/shovon.jpg"
+    },
+    {
+      name: "Tasnim",
+      role: "ID / Nickname • Role",
+      bio: "First to suggest a tour, last to pack.",
+      photo: "images/friends/tasnim.jpg"
+    },
+    {
+      name: "Shawon",
+      role: "ID / Nickname • Role",
+      bio: "Keeps the group chat alive at 2 AM.",
+      photo: "images/friends/shawon.webp"
+    },
+    {
+      name: "Tamzid",
+      role: "ID / Nickname • Role",
+      bio: "Photographer behind half of these memories.",
+      photo: "images/friends/tamzid.jpg"
+    }
+  ],
+
+  // 10 Group Memory Photos with Place & Time
+  memories: [
+    {
+      title: "First Day Together",
+      place: "Campus Central Field",
+      time: "January 15, 2024 • 4:30 PM",
+      photo: "images/memories/memory1.jpg"
+    },
+    {
+      title: "Late Night Adda",
+      place: "TSC Tea Stall",
+      time: "March 22, 2024 • 11:15 PM",
+      photo: "images/memories/memory2.jpg"
+    },
+    {
+      title: "Rainy Afternoon Walk",
+      place: "Riverside Promenade",
+      time: "July 08, 2024 • 5:10 PM",
+      photo: "images/memories/memory3.jpg"
+    },
+    {
+      title: "Post-Exam Celebration",
+      place: "Downtown Rooftop Cafe",
+      time: "September 19, 2024 • 8:00 PM",
+      photo: "images/memories/memory4.jpg"
+    },
+    {
+      title: "Early Morning Road Trip",
+      place: "Highway Viewpoint",
+      time: "November 03, 2024 • 6:20 AM",
+      photo: "images/memories/memory5.jpg"
+    },
+    {
+      title: "Winter Bonfire Night",
+      place: "Hall Courtyard",
+      time: "December 27, 2024 • 10:45 PM",
+      photo: "images/memories/memory6.jpg"
+    },
+    {
+      title: "Annual Group Tour",
+      place: "Hilltop Resort",
+      time: "February 14, 2025 • 3:40 PM",
+      photo: "images/memories/memory7.jpg"
+    },
+    {
+      title: "Sunset by the Water",
+      place: "Brahmaputra Riverbank",
+      time: "May 11, 2025 • 6:05 PM",
+      photo: "images/memories/memory8.jpg"
+    },
+    {
+      title: "Birthday Surprise",
+      place: "Room 304",
+      time: "August 29, 2025 • 12:01 AM",
+      photo: "images/memories/memory9.jpg"
+    },
+    {
+      title: "Full Squad Reunion",
+      place: "Main Gate Plaza",
+      time: "November 18, 2026 • 5:00 PM",
+      photo: "images/memories/memory10.jpg"
+    }
+  ]
+};
+
+// =========================================================
+// RENDER ENGINE — No need to edit below unless changing layout
+// =========================================================
+document.addEventListener("DOMContentLoaded", () => {
+  document.getElementById("site-title").textContent = SITE_DATA.title;
+  document.getElementById("site-subtitle").textContent = SITE_DATA.subtitle;
+  document.getElementById("footer-text").textContent = SITE_DATA.footer;
+
+  // Render 10 Friends
+  const friendsGrid = document.getElementById("friends-grid");
+  SITE_DATA.friends.forEach((friend) => {
+    const card = document.createElement("article");
+    card.className = "friend-card";
+    card.innerHTML = `
+      <div class="friend-photo-wrap">
+        <img src="${friend.photo}" alt="${friend.name}" loading="lazy"
+             onerror="this.src='https://placehold.co/400x400/1e293b/94a3b8?text=${encodeURIComponent(friend.name)}'">
+      </div>
+      <div class="friend-info">
+        <h3 class="friend-name">${friend.name}</h3>
+        <div class="friend-role">${friend.role}</div>
+        <p class="friend-bio">${friend.bio}</p>
+      </div>
+    `;
+    friendsGrid.appendChild(card);
+  });
+
+  // Render 10 Memories
+  const memoriesGrid = document.getElementById("memories-grid");
+  const lightbox = document.getElementById("lightbox");
+  const lightboxImg = document.getElementById("lightbox-img");
+  const lightboxTitle = document.getElementById("lightbox-title");
+  const lightboxMeta = document.getElementById("lightbox-meta");
+
+  SITE_DATA.memories.forEach((memory) => {
+    const card = document.createElement("article");
+    card.className = "memory-card";
+    card.innerHTML = `
+      <div class="memory-photo-wrap">
+        <img src="${memory.photo}" alt="${memory.title}" loading="lazy"
+             onerror="this.src='https://placehold.co/800x500/1e293b/94a3b8?text=${encodeURIComponent(memory.title)}'">
+        <div class="memory-overlay">
+          <h3 class="memory-title">${memory.title}</h3>
+          <div class="memory-meta">
+            <span>📍 ${memory.place}</span>
+            <span>🕒 ${memory.time}</span>
+          </div>
+        </div>
+      </div>
+    `;
+
+    card.addEventListener("click", () => {
+      lightboxImg.src = memory.photo;
+      lightboxImg.alt = memory.title;
+      lightboxTitle.textContent = memory.title;
+      lightboxMeta.textContent = `📍 ${memory.place}  •  🕒 ${memory.time}`;
+      lightbox.classList.add("active");
+    });
+
+    memoriesGrid.appendChild(card);
+  });
+
+  // Lightbox Close Handlers
+  document.getElementById("lightbox-close").addEventListener("click", () => {
+    lightbox.classList.remove("active");
+  });
+
+  lightbox.addEventListener("click", (e) => {
+    if (e.target === lightbox) lightbox.classList.remove("active");
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") lightbox.classList.remove("active");
+  });
+});

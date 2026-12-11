@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Crew — 10 Friends & Memories</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="hero">
+    <div class="container">
+      <h1 id="site-title">The 10 Originals</h1>
+      <p id="site-subtitle">Ten friends, countless late nights, and the places we left our mark.</p>
+      <nav class="nav-links">
+        <a href="#friends-section">The Squad (10)</a>
+        <a href="#memories-section">Memories (10)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 10 Friends Identity Section -->
+    <section id="friends-section" class="section">
+      <div class="section-header">
+        <h2>The Squad</h2>
+        <span class="badge">10 Members</span>
+      </div>
+      <div id="friends-grid" class="friends-grid">
+        <!-- Populated dynamically by script.js -->
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- 10 Group Memories Section -->
+    <section id="memories-section" class="section">
+      <div class="section-header">
+        <h2>Captured Moments</h2>
+        <span class="badge">10 Memories</span>
+      </div>
+      <div id="memories-grid" class="memories-grid">
+        <!-- Populated dynamically by script.js -->
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox Modal for Viewing Full Photos -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button id="lightbox-close" class="lightbox-close" aria-label="Close">&times;</button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="" />
+      <div class="lightbox-caption">
+        <h3 id="lightbox-title"></h3>
+        <p id="lightbox-meta"></p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p id="footer-text">Built for the squad &bull; Hosted on GitHub Pages</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
