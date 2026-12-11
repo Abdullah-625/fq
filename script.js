@@ -88,43 +88,43 @@ const SITE_DATA = {
       title: "Rainy Afternoon Walk",
       place: "Riverside Promenade",
       time: "July 08, 2024 • 5:10 PM",
-      photo: "images/memories/memory3.jpg"
+      photo: "images/memories/shovonbd.jpg"
     },
     {
       title: "Post-Exam Celebration",
       place: "Downtown Rooftop Cafe",
       time: "September 19, 2024 • 8:00 PM",
-      photo: "images/memories/memory4.jpg"
+      photo: "images/memories/viralbiri.jpg"
     },
     {
       title: "Early Morning Road Trip",
       place: "Highway Viewpoint",
       time: "November 03, 2024 • 6:20 AM",
-      photo: "images/memories/memory5.jpg"
+      photo: "images/memories/ratargul.JPG"
     },
     {
       title: "Winter Bonfire Night",
       place: "Hall Courtyard",
       time: "December 27, 2024 • 10:45 PM",
-      photo: "images/memories/memory6.jpg"
+      photo: "images/memories/sadapator.JPG"
     },
     {
       title: "Annual Group Tour",
       place: "Hilltop Resort",
       time: "February 14, 2025 • 3:40 PM",
-      photo: "images/memories/memory7.jpg"
+      photo: "images/memories/tamzidbd.jpg"
     },
     {
       title: "Sunset by the Water",
       place: "Brahmaputra Riverbank",
       time: "May 11, 2025 • 6:05 PM",
-      photo: "images/memories/memory8.jpg"
+      photo: "images/memories/mujabd.jpg"
     },
     {
       title: "Birthday Surprise",
       place: "Room 304",
       time: "August 29, 2025 • 12:01 AM",
-      photo: "images/memories/memory9.jpg"
+      photo: "images/memories/elec.jpg"
     },
     {
       title: "Full Squad Reunion",
